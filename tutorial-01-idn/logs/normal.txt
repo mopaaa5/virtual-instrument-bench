@@ -1,0 +1,2 @@
+TX *IDN?
+RX VirtualBench,VI-001,SIM0001,1.0.0

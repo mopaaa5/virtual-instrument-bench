@@ -1,0 +1,7 @@
+# Virtual Instrument Bench
+
+虚拟仪器与自动化测试台：把一次仪器会话拆成识别、配置、触发、读数、超时恢复、记录回放等行为，每轮只做一小步、每步都能用脚本独立验收；长期给 VNA、示波器、PCIe、802.3ck、802.3dj 专题提供共同的自动化测试基础。
+
+## Tutorials
+
+- [Tutorial 1 · One identity query](tutorial-01-idn/README.md) — 只发送一次 `*IDN?`：正常模式打印固定虚拟仪器标识，静默模式在 1 秒超时后报告超时并退出。两段运行记录就是本篇教程的完整例子。

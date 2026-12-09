@@ -1,0 +1,2 @@
+TX *IDN?
+TIMEOUT *IDN? after 1.000 s
