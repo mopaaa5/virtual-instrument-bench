@@ -6,3 +6,4 @@
 
 - [Tutorial 1 · One identity query](tutorial-01-idn/README.md) — 只发送一次 `*IDN?`：正常模式打印固定虚拟仪器标识，静默模式在 1 秒超时后报告超时并退出。两段运行记录就是本篇教程的完整例子。
 - [Tutorial 2 · Single configuration-item write confirmation](tutorial-02-conf/README.md) — 在已完成识别的同一虚拟会话中发送一次 `CONF:FREQ 1.000e9`，模拟器保存该值并返回固定确认 `OK`。
+- [Tutorial 3 · Single trigger confirmation](tutorial-03-trg/README.md) — 在已完成识别且已配置 1 GHz 的同一虚拟会话中发送一次 `*TRG`，模拟器将 `triggered` 从 `False` 置为 `True`，保持原有频率配置并返回固定确认 `OK`。
