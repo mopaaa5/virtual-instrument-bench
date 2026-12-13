@@ -1,0 +1,5 @@
+TX READ?
+TIMEOUT READ? after 1.000 s
+RECOVER discarded 1 stale reply
+TX READ?
+RX 0.125 V
