@@ -1,0 +1,4 @@
+RECORD exchanges=4
+REPLAY exchanges=4
+STATE identified=True frequency_hz=1000000000 triggered=True
+PASS record replay

@@ -9,3 +9,4 @@
 - [Tutorial 3 · Single trigger confirmation](tutorial-03-trg/README.md) — 在已完成识别且已配置 1 GHz 的同一虚拟会话中发送一次 `*TRG`，模拟器将 `triggered` 从 `False` 置为 `True`，保持原有频率配置并返回固定确认 `OK`。
 - [Tutorial 4 · Single reading](tutorial-04-read/README.md) — 在已完成识别、配置 1 GHz 且已触发的同一虚拟会话中发送一次 `READ?`，模拟器返回固定模拟电压读数 `0.125 V`。
 - [Tutorial 5 · Timeout recovery](tutorial-05-timeout-recovery/README.md) — 演示一次 `READ?` 超时、排除一条迟到应答，并在只重试一次后恢复读取。
+- [Tutorial 6 · Deterministic record and replay](tutorial-06-record-replay/README.md) — 把四次固定交换（识别、配置、触发、读数）记录为确定性 JSON Lines transcript，再对全新模拟器回放并逐条精确校验应答；篡改任一应答会被检出。

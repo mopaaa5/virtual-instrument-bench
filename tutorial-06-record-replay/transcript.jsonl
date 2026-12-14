@@ -1,0 +1,4 @@
+{"tx":"*IDN?","rx":"VirtualBench,VI-001,SIM0001,1.0.0"}
+{"tx":"CONF:FREQ 1.000e9","rx":"OK"}
+{"tx":"*TRG","rx":"OK"}
+{"tx":"READ?","rx":"0.125 V"}
