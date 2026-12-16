@@ -11,3 +11,4 @@
 - [Tutorial 5 · Timeout recovery](tutorial-05-timeout-recovery/README.md) — 演示一次 `READ?` 超时、排除一条迟到应答，并在只重试一次后恢复读取。
 - [Tutorial 6 · Deterministic record and replay](tutorial-06-record-replay/README.md) — 把四次固定交换（识别、配置、触发、读数）记录为确定性 JSON Lines transcript，再对全新模拟器回放并逐条精确校验应答；篡改任一应答会被检出。
 - [Tutorial 7 · Error queue](tutorial-07-error-queue/README.md) — 发送一次未定义命令 `CONF:BOGUS 1` 入队一条模拟错误，再用两次 `SYST:ERR?` 依次读出 `-113,"Undefined header"` 与 `0,"No error"`，证明队列已读空且会话状态不变。
+- [Tutorial 8 · Clear status](tutorial-08-clear-status/README.md) — 发送一次未定义命令 `CONF:BOGUS 1` 入队一条模拟错误，再用 `*CLS` 清掉它并以 `SYST:ERR?` 回 `0,"No error"` 验证；会话配置与触发状态不变，证明 `*CLS` 不是 `*RST`、也不做传输重同步。

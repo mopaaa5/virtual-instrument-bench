@@ -1,0 +1,5 @@
+TX CONF:BOGUS 1
+TX *CLS
+TX SYST:ERR?
+RX 0,"No error"
+STATE identified=True frequency_hz=1000000000 triggered=True errors=0
